@@ -124,6 +124,11 @@
     .people { padding-left: 0; }
     .people strong { color: var(--color-primary); }
 
+    .persp-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+    .persp-grid figure { margin: 0; }
+    .persp-grid img { display: block; width: 100%; height: auto; border-radius: 6px; }
+    .persp-grid figcaption { font-size: 0.85rem; margin-top: 0.4rem; color: var(--color-primary); }
+    @media (max-width: 600px) { .persp-grid { grid-template-columns: minmax(0, 1fr); } }
     .status {
       border-left: 4px solid var(--color-accent);
       padding-left: 1.25rem;
@@ -316,7 +321,12 @@
           <p>2026年10月、BONUS TRACK (下北沢) のテナント募集に、この構想で応募しました。1次の書類選考で落選しました。</p>
           <p>いまは、下北沢の代沢・代田・北沢で、1階で軽飲食ができる物件を探しています。いきさつは <a href="https://www.facebook.com/hideo.teramura/posts/pfbid0XmpPrYtuDPhT22QFBJNRrWVwtwWAxuJPNbaV4u1GW8aANTfw1NzvCKcU3uy2mrF6l" target="_blank" rel="noopener" style="color:var(--color-accent);">寺村の Facebook の投稿 &rarr;</a> に書いています。</p>
           <p>候補のひとつとして、下北沢の線路跡の通路に面した、ガラス張りの2階 (約17m2) を検討しています。1階と2階をひとつにまとめて、ワンフロアで半日閑を始める形です。この部屋に半日閑を入れた場合の平面図とパースを描きました。</p>
-          <p>家具は1組だけです。片面が木、片面が畳の箱を並べ替えて、「茶館」「車座」「ワークショップ」「DJ パーティ」の4つの場面を切り替えます。最初は置くだけで小さく始め、本棚やスピーカーを吊るのは、あとから足していきます。</p>
+          <div class="persp-grid">
+            <figure><img src="/img/hannichikan/hannichikan-chakan.jpg" alt="茶館のときの2階のパース" loading="lazy" width="1920" height="1080"><figcaption>茶館</figcaption></figure>
+            <figure><img src="/img/hannichikan/hannichikan-kurumaza.jpg" alt="車座のときの2階のパース" loading="lazy" width="1920" height="1080"><figcaption>車座</figcaption></figure>
+            <figure><img src="/img/hannichikan/hannichikan-workshop.jpg" alt="ワークショップのときの2階のパース" loading="lazy" width="1920" height="1080"><figcaption>ワークショップ</figcaption></figure>
+            <figure><img src="/img/hannichikan/hannichikan-party.jpg" alt="DJ パーティのときの2階のパース" loading="lazy" width="1920" height="1080"><figcaption>DJ パーティ</figcaption></figure>
+          </div>
           <p><a href="https://claude.ai/artifact/9kcim3cj6tTGRopYz71acf" target="_blank" rel="noopener" style="color:var(--color-accent);">イメージ図を見る &rarr;</a></p>
           <p><strong>いい物件の話、一緒にやりたいこと、何でも声をかけてください。</strong></p>
         </div>
